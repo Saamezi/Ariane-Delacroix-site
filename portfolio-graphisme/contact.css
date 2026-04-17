@@ -1,0 +1,139 @@
+/* ============================================================
+   contact.css — Page et section de contact
+   ============================================================ */
+
+/* Conteneur principal de la page contact */
+.contact-page {
+  padding: var(--spacing-xl) var(--spacing-xl);
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: flex-start;
+}
+
+/* Colonne de gauche : infos et texte */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  flex: 1;
+}
+
+/* Titre de la page contact */
+.contact-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+/* Texte d'introduction */
+.contact-intro {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 440px;
+}
+
+/* Liens de contact (email, téléphone) */
+.contact-link {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color var(--transition-base);
+}
+
+.contact-link:hover {
+  color: var(--color-accent);
+}
+
+/* Colonne de droite : formulaire */
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Groupe label + champ */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Label du formulaire */
+.form-group label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+/* Champs texte et textarea */
+.form-group input,
+.form-group textarea {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-md);
+  transition: border-color var(--transition-base);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* Textarea plus haute */
+.form-group textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+/* Bouton d'envoi du formulaire */
+.btn-submit {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--bg-page);
+  background-color: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-card);
+  padding: var(--spacing-md) var(--spacing-lg);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color var(--transition-base);
+}
+
+.btn-submit:hover {
+  background-color: var(--color-accent);
+}
+
+/* ---- Mobile (max 768px) ---- */
+@media (max-width: 768px) {
+  .contact-page {
+    flex-direction: column;
+    padding: var(--spacing-lg) var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+
+  .contact-title {
+    font-size: 2.5rem;
+  }
+}

@@ -1,0 +1,127 @@
+/* ============================================================
+   projects.css — Grille de projets et section de présentation
+   ============================================================ */
+
+/* Section contenant la grille */
+.projects {
+  padding: var(--spacing-xl) var(--spacing-xl);
+  border-bottom: 1px solid var(--bg-card);
+}
+
+/* Étiquette de section */
+.section-label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Grille 3 colonnes */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Carte individuelle d'un projet */
+.project-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-card);
+  overflow: hidden; /* Nécessaire pour que l'image respecte le border-radius de la carte */
+  transition: transform var(--transition-base);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Lien qui enveloppe toute la carte */
+.project-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Image de la carte */
+.project-card-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: opacity var(--transition-base);
+}
+
+.project-card-link:hover .project-card-image {
+  opacity: 0.85;
+}
+
+/* Zone de texte sous l'image */
+.project-card-body {
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Nom du client — titre de la carte */
+.project-card-client {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Discipline du projet */
+.project-card-discipline {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Année */
+.project-card-year {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* ---- Section de présentation courte (accueil) ---- */
+.about-preview {
+  padding: var(--spacing-xl) var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+  border-bottom: 1px solid var(--bg-card);
+}
+
+/* Texte de présentation */
+.about-preview-text {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 700px;
+}
+
+/* ---- Mobile (max 768px) ---- */
+@media (max-width: 768px) {
+  .projects {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-preview {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Ariane Delacroix</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+
+  <!-- Styles spécifiques à la page À propos -->
+  <style>
+    /* Conteneur principal de la page à propos */
+    .apropos-page {
+      padding: var(--spacing-xl) var(--spacing-xl);
+      display: flex;
+      gap: var(--spacing-xl);
+      align-items: flex-start;
+      border-bottom: 1px solid var(--bg-card);
+    }
+
+    /* Colonne de gauche : photo et informations courtes */
+    .apropos-sidebar {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+    }
+
+    /* Photo de profil */
+    .apropos-photo {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      border-radius: var(--radius-card);
+    }
+
+    /* Informations rapides sous la photo */
+    .apropos-quick-info {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+
+    .apropos-info-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--bg-card);
+      padding-bottom: var(--spacing-sm);
+    }
+
+    .apropos-info-label {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .apropos-info-value {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      color: var(--text-primary);
+    }
+
+    /* Colonne de droite : texte long */
+    .apropos-content {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+    }
+
+    /* Titre de la page */
+    .apropos-title {
+      font-family: var(--font-heading);
+      font-size: 4rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    /* Texte biographique */
+    .apropos-bio {
+      font-family: var(--font-body);
+      font-size: var(--font-size-base);
+      color: var(--text-secondary);
+      line-height: 1.85;
+    }
+
+    /* Section compétences */
+    .apropos-skills {
+      padding: var(--spacing-xl) var(--spacing-xl);
+    }
+
+    /* Grille de compétences : 3 colonnes */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-md);
+      margin-top: var(--spacing-lg);
+    }
+
+    /* Carte d'une compétence */
+    .skill-card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-card);
+      padding: var(--spacing-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+
+    .skill-card-title {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .skill-card-text {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Mobile (max 768px) */
+    @media (max-width: 768px) {
+      .apropos-page {
+        flex-direction: column;
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .apropos-title {
+        font-size: 2.5rem;
+      }
+
+      .apropos-skills {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header>
+    <nav class="nav">
+      <a href="accueil.html" class="nav-logo">Ariane Delacroix</a>
+      <ul class="nav-links">
+        <li><a href="accueil.html">Accueil</a></li>
+        <li><a href="a-propos.html" class="actif">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== CONTENU PRINCIPAL ========== -->
+    <section class="apropos-page">
+
+      <!-- Colonne gauche : photo + infos rapides -->
+      <aside class="apropos-sidebar">
+        <img
+          src="https://picsum.photos/seed/arianeprofil/600/800"
+          alt="Portrait d'Ariane Delacroix, graphiste et directrice artistique, en atelier"
+          class="apropos-photo"
+        >
+        <div class="apropos-quick-info">
+          <div class="apropos-info-item">
+            <span class="apropos-info-label">Localisation</span>
+            <span class="apropos-info-value">Paris, France</span>
+          </div>
+          <div class="apropos-info-item">
+            <span class="apropos-info-label">Formation</span>
+            <span class="apropos-info-value">École de Condé, Nice</span>
+          </div>
+          <div class="apropos-info-item">
+            <span class="apropos-info-label">Diplôme</span>
+            <span class="apropos-info-value">DSAA Graphisme, 2017</span>
+          </div>
+          <div class="apropos-info-item">
+            <span class="apropos-info-label">Disponibilité</span>
+            <span class="apropos-info-value">Freelance — 2024</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Colonne droite : titre + biographie -->
+      <div class="apropos-content">
+        <h1 class="apropos-title">Ariane<br>Delacroix</h1>
+        <p class="apropos-bio">
+          Diplômée de l'École de Condé à Nice en 2017, je travaille depuis à la croisée du graphisme
+          de presse, de l'identité visuelle et du design numérique. Mon parcours m'a conduit de la
+          direction artistique pour la mode et le luxe jusqu'au design d'interface et à la communication
+          de marque. Je collabore aussi bien avec de grandes enseignes internationales qu'avec des studios
+          indépendants en quête d'une identité forte et cohérente.
+        </p>
+        <p class="apropos-bio">
+          Chaque projet commence par une écoute attentive : comprendre la marque, son positionnement,
+          ses tensions internes. C'est dans cet espace de compréhension que naissent les choix graphiques
+          justes — ceux qui font sens avant de faire image. Je suis disponible pour des missions en freelance,
+          des collaborations ponctuelles et des projets long terme. Ouverte aux résidences de création
+          et aux projets éditoriaux à dimension internationale.
+        </p>
+        <a href="contact.html" class="btn">Me contacter</a>
+      </div>
+
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section class="apropos-skills">
+      <p class="section-label">Compétences</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <p class="skill-card-title">Direction artistique</p>
+          <p class="skill-card-text">Cadrage éditorial, systèmes visuels, direction de prises de vue, cohérence cross-media entre print et digital.</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-card-title">Identité visuelle</p>
+          <p class="skill-card-text">Logotype, charte graphique, déclinaisons sur supports variés. Approche sémiotique du signe de marque.</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-card-title">Design éditorial</p>
+          <p class="skill-card-text">Mise en page presse et luxe, typographie avancée, direction de fabrication offset et numérique.</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-card-title">Design numérique</p>
+          <p class="skill-card-text">UI design, prototypage Figma, webdesign, intégration HTML/CSS. Conception centrée sur l'expérience utilisateur.</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-card-title">Motion design</p>
+          <p class="skill-card-text">Animation graphique, séquences de marque, storyboard, After Effects. Conception de systèmes animés cohérents.</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-card-title">Outils</p>
+          <p class="skill-card-text">InDesign, Illustrator, Photoshop, Figma, After Effects, HTML/CSS. Maîtrise des flux de production print et web.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <a href="accueil.html" class="footer-logo">Ariane Delacroix</a>
+      <ul class="footer-social">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+      <p class="footer-copyright">© 2024 Ariane Delacroix</p>
+    </div>
+  </footer>
+
+</body>
+</html>

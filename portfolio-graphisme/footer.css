@@ -1,0 +1,85 @@
+/* ============================================================
+   footer.css — Pied de page
+   ============================================================ */
+
+/* Conteneur du footer */
+footer {
+  border-top: 1px solid var(--bg-card);
+  padding: var(--spacing-lg) var(--spacing-xl);
+}
+
+/* Disposition en ligne : logo, réseaux, copyright */
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+/* Nom / logo dans le footer */
+.footer-logo {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition: color var(--transition-base);
+}
+
+.footer-logo:hover {
+  color: var(--color-accent);
+}
+
+/* Liens vers les réseaux sociaux */
+.footer-social {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--spacing-lg);
+}
+
+.footer-social a {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition: color var(--transition-base);
+}
+
+.footer-social a:hover {
+  color: var(--color-accent);
+}
+
+/* Copyright */
+.footer-copyright {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.05em;
+}
+
+/* ---- Mobile (max 768px) ---- */
+@media (max-width: 768px) {
+  footer {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--spacing-md);
+  }
+
+  .footer-social {
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ariane Delacroix — Portfolio Graphisme</title>
+
+  <!-- Polices Google Fonts : Syne pour les titres, Inter pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre requis -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header>
+    <nav class="nav">
+      <a href="accueil.html" class="nav-logo">Ariane Delacroix</a>
+      <ul class="nav-links">
+        <li><a href="accueil.html" class="actif">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== 1. HERO — Grande bannière d'introduction ========== -->
+    <section class="hero">
+      <p class="hero-label">Graphiste &amp; Directrice artistique — Paris</p>
+      <h1 class="hero-title">Forme,<br>Sens,<br>Précision.</h1>
+      <p class="hero-text">
+        Graphiste et directrice artistique basée à Paris, je conçois des identités visuelles,
+        des systèmes éditoriaux et des interfaces qui portent un point de vue. Mon travail
+        s'articule autour d'une conviction simple : la forme n'est jamais neutre. Chaque projet
+        est une occasion de construire du sens, de donner de la cohérence à une marque et de
+        faire résonner un message avec précision et intention.
+      </p>
+      <a href="contact.html" class="btn">Discutons d'un projet</a>
+    </section>
+
+    <!-- ========== 2. GRILLE DE PROJETS ========== -->
+    <section class="projects">
+      <p class="section-label">Projets sélectionnés</p>
+
+      <div class="projects-grid">
+
+        <!-- Carte projet 01 : Dior -->
+        <article class="project-card">
+          <a href="projet-01.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/dior2020/800/600"
+              alt="Plaquette commerciale Dior, mise en page typographique sur fond blanc"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Plaquette commerciale</p>
+              <h2 class="project-card-client">Dior</h2>
+              <p class="project-card-year">2020</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Carte projet 02 : Soskin -->
+        <article class="project-card">
+          <a href="projet-02.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/soskinpack/800/600"
+              alt="Design de packaging Soskin, flacons de cosmétiques alignés sur fond minéral"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Design de packaging</p>
+              <h2 class="project-card-client">Soskin</h2>
+              <p class="project-card-year">2020</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Carte projet 03 : Nike -->
+        <article class="project-card">
+          <a href="projet-03.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/nikecampgn/800/600"
+              alt="Direction artistique Nike, campagne capsule avec typographie bold et contraste fort"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Direction artistique</p>
+              <h2 class="project-card-client">Nike</h2>
+              <p class="project-card-year">2021</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Carte projet 04 : Maison Margiela -->
+        <article class="project-card">
+          <a href="projet-04.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/margiela22/800/600"
+              alt="Identité visuelle Maison Margiela, affiche éditorial saison automne-hiver"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Identité visuelle</p>
+              <h2 class="project-card-client">Maison Margiela</h2>
+              <p class="project-card-year">2022</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Carte projet 05 : Typoterre -->
+        <article class="project-card">
+          <a href="projet-05.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/typoterre3/800/600"
+              alt="Webdesign Typoterre, interface de spécimen typographique avec navigation par caractère"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Webdesign &amp; Typographie</p>
+              <h2 class="project-card-client">Typoterre</h2>
+              <p class="project-card-year">2023</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Carte projet 06 : Citroën -->
+        <article class="project-card">
+          <a href="projet-06.html" class="project-card-link">
+            <img
+              src="https://picsum.photos/seed/citroen19m/800/600"
+              alt="Motion design Citroën, séquence animée illustrant les fonctionnalités embarquées du C5X"
+              class="project-card-image"
+            >
+            <div class="project-card-body">
+              <p class="project-card-discipline">Motion design</p>
+              <h2 class="project-card-client">Citroën</h2>
+              <p class="project-card-year">2019</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== 3 & 4. TEXTE DE PRÉSENTATION + CTA ========== -->
+    <section class="about-preview">
+      <p class="section-label">Qui suis-je ?</p>
+      <p class="about-preview-text">
+        Diplômée de l'École de Condé, je travaille à la croisée du graphisme de presse,
+        de l'identité visuelle et du design numérique. Je collabore aussi bien avec de grandes
+        enseignes internationales qu'avec des studios indépendants en quête d'une écriture forte.
+        Ce qui m'intéresse, c'est la tension entre contrainte et liberté formelle — l'espace
+        dans lequel les bons choix graphiques émergent.
+      </p>
+      <a href="a-propos.html" class="btn">En savoir plus</a>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <a href="accueil.html" class="footer-logo">Ariane Delacroix</a>
+      <ul class="footer-social">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+      <p class="footer-copyright">© 2024 Ariane Delacroix</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* ============================================================
+   variables.css — Design tokens du site
+   ============================================================
+   C'est ici que tu personnalises l'identité visuelle du site.
+   Modifie les valeurs de couleur, typographie et espacement
+   pour changer l'apparence de toutes les pages d'un seul coup.
+   ============================================================ */
+
+:root {
+
+  /* --- Couleurs ---
+     Ces variables définissent la palette complète du site.
+     --color-primary  : couleur forte pour les boutons et liens
+     --color-accent   : couleur de mise en valeur au survol
+     --bg-page        : arrière-plan général de la page
+     --bg-card        : arrière-plan des cartes et blocs
+     --text-primary   : texte principal et titres
+     --text-secondary : texte secondaire, légendes, labels
+  */
+  --color-primary:   #FF6B00;
+  --color-accent:    #FFCC00;
+  --bg-page:         #1A0A00;
+  --bg-card:         #2A1200;
+  --text-primary:    #FFD9B3;
+  --text-secondary:  #C48050;
+
+  /* --- Typographie ---
+     Change les polices ici en remplaçant le nom de la famille.
+     N'oublie pas d'importer la nouvelle police via Google Fonts
+     dans chaque fichier HTML.
+  */
+  --font-heading: 'Syne', serif;
+  --font-body:    'Inter', sans-serif;
+  --font-size-base: 16px;
+
+  /* --- Espacements ---
+     Système d'espacement cohérent en 4 tailles.
+     sm = petit, md = moyen, lg = grand, xl = très grand.
+  */
+  --spacing-sm:  8px;
+  --spacing-md:  16px;
+  --spacing-lg:  32px;
+  --spacing-xl:  64px;
+
+  /* --- Divers ---
+     --radius-card     : arrondi des coins des cartes
+     --transition-base : durée et courbe des animations au survol
+  */
+  --radius-card:     8px;
+  --transition-base: 0.2s ease;
+}

@@ -1,0 +1,88 @@
+/* ============================================================
+   nav.css — Barre de navigation
+   ============================================================ */
+
+/* En-tête sticky : reste visible pendant tout le défilement.
+   position: sticky est autorisé pour la navigation (voir brief).
+   Le fond plein empêche le contenu de "passer à travers". */
+header {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--bg-card);
+}
+
+/* Conteneur principal de la nav : logo à gauche, liens à droite */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-xl);
+}
+
+/* Logo / nom du designer */
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition: color var(--transition-base);
+}
+
+.nav-logo:hover {
+  color: var(--color-accent);
+}
+
+/* Liste de liens de navigation */
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--spacing-lg);
+}
+
+/* Chaque lien de navigation */
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: color var(--transition-base);
+}
+
+.nav-links a:hover {
+  color: var(--color-accent);
+}
+
+/* Lien actif : met en valeur la page courante */
+.nav-links a.actif {
+  color: var(--color-primary);
+}
+
+/* ---- Mobile (max 768px) ----
+   Sur mobile, logo et liens s'empilent verticalement.
+   Les liens restent visibles horizontalement (pas de menu burger). */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+  }
+
+  .nav-links {
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.7rem;
+  }
+}

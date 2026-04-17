@@ -1,0 +1,158 @@
+/* ============================================================
+   projet.css — Gabarit partagé par toutes les pages de détail
+   Ce fichier est lié à : projet-01.html, projet-02.html, etc.
+   Seuls les contenus (textes, images) changent d'une page à l'autre.
+   ============================================================ */
+
+/* ---- Image pleine largeur en haut de page ---- */
+
+/* Conteneur de l'image principale */
+.projet-hero {
+  width: 100%;
+}
+
+/* Image héro : occupe toute la largeur, hauteur fixe */
+.projet-hero-image {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+}
+
+/* ---- Bloc d'informations du projet ---- */
+
+.projet-info {
+  padding: var(--spacing-xl) var(--spacing-xl);
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: flex-start;
+  border-bottom: 1px solid var(--bg-card);
+}
+
+/* Colonne de gauche : titre et méta */
+.projet-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  flex: 1;
+}
+
+/* Titre du projet (h1 unique de la page) */
+.projet-title {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Discipline */
+.projet-discipline {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+/* Année */
+.projet-year {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.1em;
+}
+
+/* Colonne de droite : description */
+.projet-description {
+  flex: 2;
+}
+
+.projet-description p {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 640px;
+}
+
+/* ---- Galerie de 4 images en bas de page ---- */
+
+.projet-gallery {
+  padding: var(--spacing-xl) var(--spacing-xl);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Figure individuelle (image + légende) */
+.projet-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Image de la galerie */
+.projet-figure img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+
+/* Légende sous l'image */
+.projet-figure figcaption {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+/* Lien de retour vers l'accueil */
+.projet-retour {
+  display: inline-block;
+  margin: var(--spacing-lg) var(--spacing-xl);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: color var(--transition-base);
+}
+
+.projet-retour:hover {
+  color: var(--color-accent);
+}
+
+/* ---- Mobile (max 768px) ---- */
+@media (max-width: 768px) {
+  .projet-hero-image {
+    height: 260px;
+  }
+
+  .projet-info {
+    flex-direction: column;
+    padding: var(--spacing-lg) var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+
+  .projet-title {
+    font-size: 2.5rem;
+  }
+
+  .projet-gallery {
+    grid-template-columns: 1fr;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projet-retour {
+    margin: var(--spacing-lg) var(--spacing-md);
+  }
+}

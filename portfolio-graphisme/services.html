@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Ariane Delacroix</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+
+  <!-- Styles spécifiques à la page Services -->
+  <style>
+
+    /* Conteneur de la liste de services */
+    .services-list {
+      padding: var(--spacing-xl) var(--spacing-xl);
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border-bottom: 1px solid var(--bg-card);
+    }
+
+    /* Ligne d'un service : numéro + titre + description + tarif */
+    .service-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--spacing-lg);
+      padding: var(--spacing-lg) 0;
+      border-bottom: 1px solid var(--bg-card);
+      transition: background-color var(--transition-base);
+    }
+
+    .service-item:hover {
+      background-color: var(--bg-card);
+      padding-left: var(--spacing-md);
+      padding-right: var(--spacing-md);
+      border-radius: var(--radius-card);
+    }
+
+    /* Numéro du service */
+    .service-number {
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      letter-spacing: 0.1em;
+      min-width: 40px;
+      padding-top: 4px;
+    }
+
+    /* Corps du service : titre + description */
+    .service-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+
+    /* Titre du service */
+    .service-title {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+    }
+
+    /* Description du service */
+    .service-description {
+      font-family: var(--font-body);
+      font-size: var(--font-size-base);
+      color: var(--text-secondary);
+      line-height: 1.75;
+      max-width: 640px;
+    }
+
+    /* Liste des livrables */
+    .service-deliverables {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--spacing-sm);
+      margin-top: var(--spacing-sm);
+    }
+
+    /* Pastille d'un livrable */
+    .deliverable-tag {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      background-color: var(--bg-card);
+      border: 1px solid var(--color-accent);
+      border-radius: var(--radius-card);
+      padding: 4px var(--spacing-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* Section CTA en bas de page */
+    .services-cta {
+      padding: var(--spacing-xl) var(--spacing-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+      align-items: flex-start;
+    }
+
+    .services-cta-title {
+      font-family: var(--font-heading);
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+
+    /* Mobile (max 768px) */
+    @media (max-width: 768px) {
+      .services-list {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .service-item {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+      }
+
+      .service-title {
+        font-size: 1.5rem;
+      }
+
+      .services-cta {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .services-cta-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header>
+    <nav class="nav">
+      <a href="accueil.html" class="nav-logo">Ariane Delacroix</a>
+      <ul class="nav-links">
+        <li><a href="accueil.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="services.html" class="actif">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO DE LA PAGE SERVICES ========== -->
+    <section class="hero">
+      <p class="hero-label">Ce que je propose</p>
+      <h1 class="hero-title">Services</h1>
+      <p class="hero-text">
+        De la stratégie graphique à la production finale, j'interviens sur l'ensemble du spectre
+        du design de communication. Chaque prestation est construite sur mesure : pas de forfaits
+        génériques, mais une réponse adaptée aux besoins réels du projet et de la structure cliente.
+        Les tarifs sont communiqués sur devis après un premier échange.
+      </p>
+    </section>
+
+    <!-- ========== LISTE DES SERVICES ========== -->
+    <section class="services-list">
+
+      <!-- Service 01 : Direction artistique -->
+      <article class="service-item">
+        <p class="service-number">01</p>
+        <div class="service-body">
+          <h2 class="service-title">Direction artistique</h2>
+          <p class="service-description">
+            Définition du cadre visuel d'un projet, de la stratégie éditoriale à la supervision
+            de la production. J'interviens en amont pour structurer l'identité visuelle d'une
+            campagne, d'une publication ou d'un lancement, et j'accompagne les équipes créatives
+            jusqu'à la livraison finale.
+          </p>
+          <div class="service-deliverables">
+            <span class="deliverable-tag">Moodboard</span>
+            <span class="deliverable-tag">Brief créatif</span>
+            <span class="deliverable-tag">Direction de prises de vue</span>
+            <span class="deliverable-tag">Suivi de production</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 02 : Identité visuelle -->
+      <article class="service-item">
+        <p class="service-number">02</p>
+        <div class="service-body">
+          <h2 class="service-title">Identité visuelle</h2>
+          <p class="service-description">
+            Conception de systèmes d'identité complets : logotype, typographie de marque,
+            palette chromatique, règles d'usage et déclinaisons sur supports print et digital.
+            Travail en profondeur sur la sémiotique du signe pour garantir une identité
+            qui tient dans le temps et dans des contextes d'usage variés.
+          </p>
+          <div class="service-deliverables">
+            <span class="deliverable-tag">Logotype</span>
+            <span class="deliverable-tag">Charte graphique</span>
+            <span class="deliverable-tag">Brand book</span>
+            <span class="deliverable-tag">Déclinaisons</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 03 : Design éditorial -->
+      <article class="service-item">
+        <p class="service-number">03</p>
+        <div class="service-body">
+          <h2 class="service-title">Design éditorial</h2>
+          <p class="service-description">
+            Mise en page de publications imprimées et numériques : catalogues, plaquettes,
+            livres, magazines, rapports annuels. Maîtrise des contraintes de fabrication offset
+            et numérique. Typo, grille, couleur et hiérarchie de l'information : chaque page
+            est pensée comme un espace de lecture, pas seulement de contenu.
+          </p>
+          <div class="service-deliverables">
+            <span class="deliverable-tag">Plaquettes</span>
+            <span class="deliverable-tag">Catalogues</span>
+            <span class="deliverable-tag">Publications</span>
+            <span class="deliverable-tag">Suivi impression</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Service 04 : Design numérique -->
+      <article class="service-item">
+        <p class="service-number">04</p>
+        <div class="service-body">
+          <h2 class="service-title">Design numérique</h2>
+          <p class="service-description">
+            Conception d'interfaces web et mobile : maquettes Figma, design system, webdesign
+            et intégration HTML/CSS. Je travaille en lien direct avec les équipes de développement
+            pour garantir la cohérence entre les intentions de design et le rendu final. Approche
+            centrée sur l'expérience utilisateur et l'accessibilité.
+          </p>
+          <div class="service-deliverables">
+            <span class="deliverable-tag">UI Design</span>
+            <span class="deliverable-tag">Prototypage Figma</span>
+            <span class="deliverable-tag">Design system</span>
+            <span class="deliverable-tag">Intégration HTML/CSS</span>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ========== CTA FINAL ========== -->
+    <section class="services-cta">
+      <h2 class="services-cta-title">Un projet<br>en tête ?</h2>
+      <a href="contact.html" class="btn">Prendre contact</a>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <a href="accueil.html" class="footer-logo">Ariane Delacroix</a>
+      <ul class="footer-social">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+      <p class="footer-copyright">© 2024 Ariane Delacroix</p>
+    </div>
+  </footer>
+
+</body>
+</html>
