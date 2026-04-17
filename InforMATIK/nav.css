@@ -1,0 +1,197 @@
+/* Ce bloc installe la navigation générale et son apparence brutaliste. */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+
+header {
+  position: sticky;
+  top: 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-lg);
+  background-color: var(--bg-page);
+  border-bottom-width: 3px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--text-primary);
+}
+
+/* Ce bloc met en valeur le nom du site comme repère principal. */
+.brand-link {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 22.5px;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+/* Ce bloc prépare le bouton burger pour le mobile. */
+.nav-toggle {
+  display: none;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  cursor: pointer;
+  transition: transform var(--transition-base);
+}
+
+.nav-toggle:hover {
+  transform: translateY(-2px);
+}
+
+/* Ce bloc regroupe les liens, la recherche et le bouton d'action. */
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Ce bloc règle l'apparence des liens de navigation. */
+.nav-link {
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-sm);
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: none;
+  border-width: 3px;
+  border-style: solid;
+  border-color: transparent;
+  transition: background-color var(--transition-base);
+  transition: color var(--transition-base);
+}
+
+.nav-link:hover {
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  border-color: var(--text-primary);
+}
+
+/* Ce bloc construit la barre de recherche avec un label visible. */
+.nav-search-form {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.nav-search-label {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-search-input {
+  min-width: 220px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+/* Ce bloc stylise le bouton principal placé dans la navigation. */
+.nav-cta {
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+.nav-cta:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ce bloc adapte la navigation pour le petit écran avec un menu ouvert au clic. */
+@media (max-width: 768px) {
+  .site-nav {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: var(--spacing-md);
+    padding-right: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    padding-left: var(--spacing-md);
+    background-color: var(--bg-card);
+    border-width: 3px;
+    border-style: solid;
+    border-color: var(--text-primary);
+  }
+
+  .nav-toggle[aria-expanded="true"] + .nav-menu {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .nav-search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-search-input {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .nav-cta {
+    text-align: center;
+  }
+}

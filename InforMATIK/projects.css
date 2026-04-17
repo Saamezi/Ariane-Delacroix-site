@@ -1,0 +1,134 @@
+/* Ce bloc prépare les sections qui affichent des cartes en grille. */
+.products-section,
+.featured-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* Ce bloc donne une structure claire au haut de chaque section. */
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.section-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 31.5px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.section-text {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Ce bloc crée les grilles en deux colonnes demandées dans le brief. */
+.products-grid,
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Ce bloc construit une carte lisible pour un produit ou un projet. */
+.product-card,
+.featured-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  background-color: var(--bg-card);
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+}
+
+/* Ce bloc encadre l'image et sa légende. */
+.product-figure,
+.featured-figure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin: 0;
+}
+
+.product-image,
+.featured-image {
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+}
+
+.product-caption,
+.featured-caption {
+  color: var(--text-secondary);
+  font-size: 16.2px;
+}
+
+/* Ce bloc organise le texte à l'intérieur des cartes. */
+.product-content,
+.featured-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.product-title,
+.featured-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 22.5px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.product-description,
+.featured-description {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Ce bloc stylise les liens de carte comme des appels à l'action. */
+.product-link,
+.featured-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+.product-link:hover,
+.featured-link:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ce bloc fait passer les grilles sur une seule colonne en mobile. */
+@media (max-width: 768px) {
+  .products-grid,
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}

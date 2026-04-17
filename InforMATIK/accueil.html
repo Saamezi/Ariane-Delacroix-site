@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Sans titre] | Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand-link" href="accueil.html">[Sans titre]</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <section class="nav-menu">
+        <section class="nav-links">
+          <a class="nav-link" href="accueil.html">Accueil</a>
+          <a class="nav-link" href="galerie-projets.html">Galerie</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="boutique.html">Boutique</a>
+          <a class="nav-link" href="a-propos.html">À propos</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </section>
+        <form class="nav-search-form" action="boutique.html" method="get">
+          <label class="nav-search-label" for="search-home">Recherche</label>
+          <input class="nav-search-input" id="search-home" name="q" type="search" placeholder="Chercher un produit">
+        </form>
+        <a class="nav-cta" href="contact.html">Demander un conseil</a>
+      </section>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products-section">
+      <section class="section-heading">
+        <p class="hero-kicker">Boutique en ligne</p>
+        <h1 class="hero-title">Protections, accessoires et outils pour sécuriser vos appareils sans détour</h1>
+        <p class="hero-text">Des protections lisibles, des outils concrets et des accessoires solides pour équiper vos appareils sans complexité, avec une esthétique directe et des choix faciles.</p>
+      </section>
+
+      <section class="products-grid">
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/antivirus-suite.jpg" alt="Interface d'antivirus affichant des analyses et des alertes de sécurité">
+            <figcaption class="product-caption">Protection logicielle claire pour sécuriser les usages quotidiens sur plusieurs appareils.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h2 class="product-title">Suite Antivirus Atelier</h2>
+            <p class="product-description">Antivirus complet pour postes domestiques avec surveillance continue, alertes lisibles et installation rapide pour protéger navigation, fichiers sensibles et comptes.</p>
+            <a class="product-link" href="boutique.html">Voir le produit</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/laptop-case.jpg" alt="Housse rigide pour ordinateur posée sur une table de travail">
+            <figcaption class="product-caption">Protection rigide pensée pour transporter un ordinateur dans des conditions actives.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h2 class="product-title">Coque Ordinateur Impact</h2>
+            <p class="product-description">Coque antichoc pour ordinateur portable, pensée pour absorber les chocs quotidiens, limiter les rayures visibles et prolonger la durée d'usage.</p>
+            <a class="product-link" href="boutique.html">Voir le produit</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/phone-case.jpg" alt="Coque de téléphone renforcée montrant des angles épais et une prise texturée">
+            <figcaption class="product-caption">Coque stable pour protéger un téléphone pendant les déplacements et ateliers.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h2 class="product-title">Coque Téléphone Grip</h2>
+            <p class="product-description">Coque renforcée pour téléphone, avec finition mate, prise stable et accès précis aux boutons, utile en atelier, transport ou déplacement.</p>
+            <a class="product-link" href="boutique.html">Voir le produit</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/repair-kit.jpg" alt="Kit de réparation informatique avec tournevis et outils alignés">
+            <figcaption class="product-caption">Outils essentiels pour ouvrir, nettoyer et réparer les appareils courants.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h2 class="product-title">Kit Réparation Essentiel</h2>
+            <p class="product-description">Kit de réparation compact réunissant tournevis, pinces et ventouses, idéal pour remplacer composants simples sans perdre facilement de petites pièces.</p>
+            <a class="product-link" href="boutique.html">Voir le produit</a>
+          </section>
+        </article>
+      </section>
+    </section>
+
+    <section class="intro-section">
+      <section class="intro-block">
+        <h2 class="intro-title">Une boutique pensée pour les usages réels</h2>
+        <p class="intro-text">Notre boutique rassemble des protections numériques et des accessoires physiques pensés pour durer dans un usage quotidien. Vous pouvez comparer des antivirus, des coques renforcées, des outils de réparation et des solutions réseau sans vocabulaire compliqué. Chaque fiche privilégie des informations lisibles, une utilité concrète et des choix adaptés aux étudiants, indépendants et petits ateliers créatifs aux usages du moment.</p>
+      </section>
+    </section>
+
+    <section class="cta-section">
+      <section class="cta-box">
+        <h2 class="cta-title">Besoin d'un choix rapide</h2>
+        <p class="cta-text">Parcourez la boutique complète pour comparer les protections, les accessoires robustes et les outils de maintenance les plus utiles selon votre matériel.</p>
+        <a class="hero-button" href="boutique.html">Explorer la boutique</a>
+      </section>
+    </section>
+
+    <section class="featured-section">
+      <section class="section-heading">
+        <h2 class="section-title">Projets mis en avant</h2>
+        <p class="section-text">Des sélections directes pour protéger, réparer et organiser un poste de travail numérique.</p>
+      </section>
+
+      <section class="featured-grid">
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/firewall-box.jpg" alt="Boîtier réseau et écran de configuration de pare-feu domestique">
+            <figcaption class="featured-caption">Protection réseau simple pour achats en ligne et connexions domestiques.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Pack Pare-feu Domestique</h3>
+            <p class="featured-description">Pare-feu logiciel et filtre réseau pour limiter les intrusions, sécuriser les achats en ligne et renforcer les connexions familiales durables.</p>
+            <a class="featured-link" href="galerie-projets.html">Découvrir</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/cleaning-station.jpg" alt="Station de nettoyage pour clavier, écran et connectiques">
+            <figcaption class="featured-caption">Entretien propre pour écrans, ports et claviers utilisés chaque semaine.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Station Nettoyage Technique</h3>
+            <p class="featured-description">Station de nettoyage technique avec chiffons, soufflette et brosses, conçue pour entretenir ports, écrans et claviers sans gestes risqués courants.</p>
+            <a class="featured-link" href="galerie-projets.html">Découvrir</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/storage-drive.jpg" alt="Disque de sauvegarde posé à côté d'un ordinateur portable">
+            <figcaption class="featured-caption">Sauvegarde claire pour conserver documents, travaux et archives numériques importantes.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Module Sauvegarde Studio</h3>
+            <p class="featured-description">Module de sauvegarde externe pour conserver documents, images et travaux étudiants, avec branchement simple et rangement sécurisé au studio quotidien.</p>
+            <a class="featured-link" href="galerie-projets.html">Découvrir</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/tool-bench.jpg" alt="Plan de travail montrant outils de réparation et composants triés">
+            <figcaption class="featured-caption">Organisation nette pour intervenir calmement sur de petites réparations matérielles.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Atelier Réparation Compact</h3>
+            <p class="featured-description">Ensemble de rangement technique pour classer outils, visserie et pièces légères, afin de réparer plus sereinement les appareils essentiels.</p>
+            <a class="featured-link" href="galerie-projets.html">Découvrir</a>
+          </section>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-title">[Sans titre]</h2>
+        <p class="footer-text">Protection informatique, accessoires robustes et entretien simple pour un équipement fiable.</p>
+      </section>
+
+      <section class="footer-socials">
+        <h3 class="footer-subtitle">Réseaux sociaux</h3>
+        <a class="footer-link" href="https://www.instagram.com/">Instagram</a>
+        <a class="footer-link" href="https://www.behance.net/">Behance</a>
+        <a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a>
+      </section>
+
+      <form class="newsletter-form" action="#" method="post">
+        <h3 class="footer-subtitle">Newsletter</h3>
+        <label class="newsletter-label" for="newsletter-home">Votre e-mail</label>
+        <input class="newsletter-input" id="newsletter-home" name="email" type="email" placeholder="nom@exemple.fr">
+        <button class="newsletter-button" type="submit">S'inscrire</button>
+      </form>
+
+      <section class="footer-legal">
+        <h3 class="footer-subtitle">Mentions légales</h3>
+        <a class="footer-link" href="contact.html">Contact</a>
+        <a class="footer-link" href="a-propos.html">À propos</a>
+        <p class="footer-copy">Copyright 2026 [Sans titre]. Tous droits réservés.</p>
+      </section>
+    </section>
+  </footer>
+</body>
+</html>

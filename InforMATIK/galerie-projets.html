@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Sans titre] | Galerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand-link" href="accueil.html">[Sans titre]</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <section class="nav-menu">
+        <section class="nav-links">
+          <a class="nav-link" href="accueil.html">Accueil</a>
+          <a class="nav-link" href="galerie-projets.html">Galerie</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="boutique.html">Boutique</a>
+          <a class="nav-link" href="a-propos.html">À propos</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </section>
+        <form class="nav-search-form" action="boutique.html" method="get">
+          <label class="nav-search-label" for="search-gallery">Recherche</label>
+          <input class="nav-search-input" id="search-gallery" name="q" type="search" placeholder="Chercher un produit">
+        </form>
+        <a class="nav-cta" href="contact.html">Demander un conseil</a>
+      </section>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <section class="hero-content">
+        <p class="hero-kicker">Galerie / projets</p>
+        <h1 class="hero-title">Sélections visuelles pour comprendre nos protections, accessoires et outils informatiques</h1>
+        <p class="hero-text">Des protections lisibles, des outils concrets et des accessoires solides pour équiper vos appareils sans complexité, avec une esthétique directe et des choix faciles.</p>
+      </section>
+    </section>
+
+    <section class="featured-section">
+      <section class="section-heading">
+        <h2 class="section-title">Galerie des solutions</h2>
+        <p class="section-text">Une vue d'ensemble pour repérer rapidement les usages, les matières et les fonctions.</p>
+      </section>
+
+      <section class="featured-grid">
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/antivirus-suite.jpg" alt="Écran montrant un tableau de bord d'antivirus actif">
+            <figcaption class="featured-caption">Suivi simple des risques, analyses et protections activées au quotidien.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Sécurité Logicielle Claire</h3>
+            <p class="featured-description">Antivirus complet pour postes domestiques avec surveillance continue, alertes lisibles et installation rapide pour protéger navigation, fichiers sensibles et comptes.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/laptop-case.jpg" alt="Coque d'ordinateur ouverte avec mousse intérieure épaisse">
+            <figcaption class="featured-caption">Transport plus sûr pour un ordinateur utilisé entre école et studio.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Protection Nomade Ordinateur</h3>
+            <p class="featured-description">Coque antichoc pour ordinateur portable, pensée pour absorber les chocs quotidiens, limiter les rayures visibles et prolonger la durée d'usage.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/phone-case.jpg" alt="Téléphone protégé par une coque à texture antidérapante">
+            <figcaption class="featured-caption">Protection de téléphone pensée pour gestes rapides et surfaces imprévues.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Coque Mobile Atelier</h3>
+            <p class="featured-description">Coque renforcée pour téléphone, avec finition mate, prise stable et accès précis aux boutons, utile en atelier, transport ou déplacement.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/firewall-box.jpg" alt="Routeur et écran de contrôle d'un pare-feu connecté">
+            <figcaption class="featured-caption">Barrière réseau lisible pour sécuriser navigation, comptes et commandes en ligne.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Protection Réseau Active</h3>
+            <p class="featured-description">Pare-feu logiciel et filtre réseau pour limiter les intrusions, sécuriser les achats en ligne et renforcer les connexions familiales durables.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/cleaning-station.jpg" alt="Brosses et chiffons rangés pour nettoyer des périphériques">
+            <figcaption class="featured-caption">Entretien matériel utile pour garder des ports et écrans fonctionnels.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Nettoyage Sans Risque</h3>
+            <p class="featured-description">Station de nettoyage technique avec chiffons, soufflette et brosses, conçue pour entretenir ports, écrans et claviers sans gestes risqués courants.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+
+        <article class="featured-card">
+          <figure class="featured-figure">
+            <img class="featured-image" src="images/storage-drive.jpg" alt="Disque externe relié à un ordinateur pour une copie sécurisée">
+            <figcaption class="featured-caption">Sauvegarde pratique pour conserver travaux, images et dossiers sensibles durablement.</figcaption>
+          </figure>
+          <section class="featured-content">
+            <h3 class="featured-title">Archive Externe Studio</h3>
+            <p class="featured-description">Module de sauvegarde externe pour conserver documents, images et travaux étudiants, avec branchement simple et rangement sécurisé au studio quotidien.</p>
+            <a class="featured-link" href="boutique.html">Voir en boutique</a>
+          </section>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-title">[Sans titre]</h2>
+        <p class="footer-text">Protection informatique, accessoires robustes et entretien simple pour un équipement fiable.</p>
+      </section>
+
+      <section class="footer-socials">
+        <h3 class="footer-subtitle">Réseaux sociaux</h3>
+        <a class="footer-link" href="https://www.instagram.com/">Instagram</a>
+        <a class="footer-link" href="https://www.behance.net/">Behance</a>
+        <a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a>
+      </section>
+
+      <form class="newsletter-form" action="#" method="post">
+        <h3 class="footer-subtitle">Newsletter</h3>
+        <label class="newsletter-label" for="newsletter-gallery">Votre e-mail</label>
+        <input class="newsletter-input" id="newsletter-gallery" name="email" type="email" placeholder="nom@exemple.fr">
+        <button class="newsletter-button" type="submit">S'inscrire</button>
+      </form>
+
+      <section class="footer-legal">
+        <h3 class="footer-subtitle">Mentions légales</h3>
+        <a class="footer-link" href="contact.html">Contact</a>
+        <a class="footer-link" href="a-propos.html">À propos</a>
+        <p class="footer-copy">Copyright 2026 [Sans titre]. Tous droits réservés.</p>
+      </section>
+    </section>
+  </footer>
+</body>
+</html>

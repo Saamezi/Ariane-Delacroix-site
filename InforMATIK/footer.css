@@ -1,0 +1,118 @@
+/* Ce bloc construit un footer simple avec quatre zones claires. */
+.site-footer {
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border-top-width: 3px;
+  border-top-style: solid;
+  border-top-color: var(--text-primary);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Ce bloc donne la même logique visuelle aux colonnes du footer. */
+.footer-brand,
+.footer-socials,
+.newsletter-form,
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  background-color: var(--bg-card);
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+}
+
+.footer-title,
+.footer-subtitle {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+}
+
+.footer-title {
+  font-size: 22.5px;
+}
+
+.footer-text,
+.footer-copy {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Ce bloc stylise les liens du footer de manière visible et simple. */
+.footer-link {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.footer-link:hover {
+  color: var(--color-accent);
+}
+
+/* Ce bloc met en forme le petit formulaire de newsletter. */
+.newsletter-label {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.newsletter-input {
+  width: 100%;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+.newsletter-button {
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-weight: 600;
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+.newsletter-button:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ce bloc adapte le footer à une colonne sur mobile. */
+@media (max-width: 768px) {
+  .site-footer {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Sans titre] | Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand-link" href="accueil.html">[Sans titre]</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <section class="nav-menu">
+        <section class="nav-links">
+          <a class="nav-link" href="accueil.html">Accueil</a>
+          <a class="nav-link" href="galerie-projets.html">Galerie</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="boutique.html">Boutique</a>
+          <a class="nav-link" href="a-propos.html">À propos</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </section>
+        <form class="nav-search-form" action="boutique.html" method="get">
+          <label class="nav-search-label" for="search-shop">Recherche</label>
+          <input class="nav-search-input" id="search-shop" name="q" type="search" placeholder="Chercher un produit">
+        </form>
+        <a class="nav-cta" href="contact.html">Demander un conseil</a>
+      </section>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <section class="hero-content">
+        <p class="hero-kicker">Boutique</p>
+        <h1 class="hero-title">Tous les produits de protection informatique réunis sur une seule page</h1>
+        <p class="hero-text">Des protections lisibles, des outils concrets et des accessoires solides pour équiper vos appareils sans complexité, avec une esthétique directe et des choix faciles.</p>
+      </section>
+    </section>
+
+    <section class="products-section">
+      <section class="section-heading">
+        <h2 class="section-title">Catalogue principal</h2>
+        <p class="section-text">Des objets et logiciels choisis pour protéger, réparer et organiser vos usages.</p>
+      </section>
+
+      <section class="products-grid">
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/antivirus-suite.jpg" alt="Tableau de bord de protection antivirus avec alertes actives">
+            <figcaption class="product-caption">Protection logicielle claire pour sécuriser les usages quotidiens sur plusieurs appareils.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Suite Antivirus Atelier</h3>
+            <p class="product-description">Antivirus complet pour postes domestiques avec surveillance continue, alertes lisibles et installation rapide pour protéger navigation, fichiers sensibles et comptes.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/laptop-case.jpg" alt="Housse renforcée pour ordinateur posée à côté d'un clavier">
+            <figcaption class="product-caption">Protection rigide pensée pour transporter un ordinateur dans des conditions actives.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Coque Ordinateur Impact</h3>
+            <p class="product-description">Coque antichoc pour ordinateur portable, pensée pour absorber les chocs quotidiens, limiter les rayures visibles et prolonger la durée d'usage.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/phone-case.jpg" alt="Téléphone protégé par une coque noire épaisse">
+            <figcaption class="product-caption">Coque stable pour protéger un téléphone pendant les déplacements et ateliers.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Coque Téléphone Grip</h3>
+            <p class="product-description">Coque renforcée pour téléphone, avec finition mate, prise stable et accès précis aux boutons, utile en atelier, transport ou déplacement.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/repair-kit.jpg" alt="Jeu d'outils de précision pour réparation informatique">
+            <figcaption class="product-caption">Outils essentiels pour ouvrir, nettoyer et réparer les appareils courants.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Kit Réparation Essentiel</h3>
+            <p class="product-description">Kit de réparation compact réunissant tournevis, pinces et ventouses, idéal pour remplacer composants simples sans perdre facilement de petites pièces.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/firewall-box.jpg" alt="Boîtier réseau sécurisé avec câbles branchés">
+            <figcaption class="product-caption">Protection réseau simple pour achats en ligne et connexions domestiques.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Pack Pare-feu Domestique</h3>
+            <p class="product-description">Pare-feu logiciel et filtre réseau pour limiter les intrusions, sécuriser les achats en ligne et renforcer les connexions familiales durables.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-figure">
+            <img class="product-image" src="images/cleaning-station.jpg" alt="Ensemble d'entretien pour écran et clavier informatique">
+            <figcaption class="product-caption">Entretien propre pour écrans, ports et claviers utilisés chaque semaine.</figcaption>
+          </figure>
+          <section class="product-content">
+            <h3 class="product-title">Station Nettoyage Technique</h3>
+            <p class="product-description">Station de nettoyage technique avec chiffons, soufflette et brosses, conçue pour entretenir ports, écrans et claviers sans gestes risqués courants.</p>
+            <a class="product-link" href="contact.html">Commander</a>
+          </section>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-title">[Sans titre]</h2>
+        <p class="footer-text">Protection informatique, accessoires robustes et entretien simple pour un équipement fiable.</p>
+      </section>
+
+      <section class="footer-socials">
+        <h3 class="footer-subtitle">Réseaux sociaux</h3>
+        <a class="footer-link" href="https://www.instagram.com/">Instagram</a>
+        <a class="footer-link" href="https://www.behance.net/">Behance</a>
+        <a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a>
+      </section>
+
+      <form class="newsletter-form" action="#" method="post">
+        <h3 class="footer-subtitle">Newsletter</h3>
+        <label class="newsletter-label" for="newsletter-shop">Votre e-mail</label>
+        <input class="newsletter-input" id="newsletter-shop" name="email" type="email" placeholder="nom@exemple.fr">
+        <button class="newsletter-button" type="submit">S'inscrire</button>
+      </form>
+
+      <section class="footer-legal">
+        <h3 class="footer-subtitle">Mentions légales</h3>
+        <a class="footer-link" href="contact.html">Contact</a>
+        <a class="footer-link" href="a-propos.html">À propos</a>
+        <p class="footer-copy">Copyright 2026 [Sans titre]. Tous droits réservés.</p>
+      </section>
+    </section>
+  </footer>
+</body>
+</html>

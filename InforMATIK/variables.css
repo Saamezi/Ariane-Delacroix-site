@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #2563EB;
+  --color-accent: #EF4444;
+  --bg-page: #EEF2F7;
+  --bg-card: #DDE5F0;
+  --text-primary: #1C2951;
+  --text-secondary: #5A6A8A;
+  --font-heading: 'Inter', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-size-base: 18px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --spacing-xl: 64px;
+  --radius-card: 8px;
+  --transition-base: 0.2s ease;
+}

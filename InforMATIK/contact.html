@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Sans titre] | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand-link" href="accueil.html">[Sans titre]</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <section class="nav-menu">
+        <section class="nav-links">
+          <a class="nav-link" href="accueil.html">Accueil</a>
+          <a class="nav-link" href="galerie-projets.html">Galerie</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="boutique.html">Boutique</a>
+          <a class="nav-link" href="a-propos.html">À propos</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </section>
+        <form class="nav-search-form" action="boutique.html" method="get">
+          <label class="nav-search-label" for="search-contact">Recherche</label>
+          <input class="nav-search-input" id="search-contact" name="q" type="search" placeholder="Chercher un produit">
+        </form>
+        <a class="nav-cta" href="contact.html">Demander un conseil</a>
+      </section>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <section class="hero-content">
+        <p class="hero-kicker">Contact</p>
+        <h1 class="hero-title">Parlons de protection, de réparation simple et d'équipement informatique</h1>
+        <p class="hero-text">Des protections lisibles, des outils concrets et des accessoires solides pour équiper vos appareils sans complexité, avec une esthétique directe et des choix faciles.</p>
+      </section>
+    </section>
+
+    <section class="contact-section">
+      <section class="section-heading">
+        <h2 class="section-title">Écrire au studio</h2>
+        <p class="intro-text">Vous pouvez écrire pour demander un conseil d'achat, préparer une réparation simple ou vérifier la compatibilité d'une protection avec votre appareil. Nous répondons avec un vocabulaire clair, des étapes réalistes et des recommandations adaptées au budget. Le but reste simple : éviter les achats inutiles, protéger le matériel utile et accompagner les usages quotidiens sans dramatiser la technique pour tous vraiment.</p>
+      </section>
+
+      <section class="contact-grid">
+        <article class="contact-card">
+          <h3 class="contact-title">Coordonnées</h3>
+          <p class="contact-text">74 avenue du Signal, 75011 Paris</p>
+          <p class="contact-text">contact@sanstitre.fr</p>
+          <p class="contact-text">01 40 00 00 00</p>
+        </article>
+
+        <article class="contact-card">
+          <h3 class="contact-title">Horaires</h3>
+          <p class="contact-text">Lundi au vendredi : 10h - 19h</p>
+          <p class="contact-text">Samedi : 11h - 17h</p>
+          <p class="contact-text">Réponse moyenne sous 24 heures ouvrées</p>
+        </article>
+
+        <form class="contact-form" action="#" method="post">
+          <h3 class="contact-title">Formulaire</h3>
+          <label class="contact-label" for="name">Nom</label>
+          <input class="contact-input" id="name" name="name" type="text" placeholder="Votre nom">
+          <label class="contact-label" for="email">E-mail</label>
+          <input class="contact-input" id="email" name="email" type="email" placeholder="Votre e-mail">
+          <label class="contact-label" for="message">Message</label>
+          <textarea class="contact-textarea" id="message" name="message" rows="6" placeholder="Expliquez votre besoin"></textarea>
+          <button class="contact-button" type="submit">Envoyer</button>
+        </form>
+
+        <article class="contact-card">
+          <h3 class="contact-title">Demandes fréquentes</h3>
+          <p class="contact-text">Choix d'antivirus pour ordinateur personnel</p>
+          <p class="contact-text">Compatibilité d'une coque avec votre modèle</p>
+          <p class="contact-text">Conseil pour entretien ou petite réparation</p>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-grid">
+      <section class="footer-brand">
+        <h2 class="footer-title">[Sans titre]</h2>
+        <p class="footer-text">Protection informatique, accessoires robustes et entretien simple pour un équipement fiable.</p>
+      </section>
+
+      <section class="footer-socials">
+        <h3 class="footer-subtitle">Réseaux sociaux</h3>
+        <a class="footer-link" href="https://www.instagram.com/">Instagram</a>
+        <a class="footer-link" href="https://www.behance.net/">Behance</a>
+        <a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a>
+      </section>
+
+      <form class="newsletter-form" action="#" method="post">
+        <h3 class="footer-subtitle">Newsletter</h3>
+        <label class="newsletter-label" for="newsletter-contact">Votre e-mail</label>
+        <input class="newsletter-input" id="newsletter-contact" name="email" type="email" placeholder="nom@exemple.fr">
+        <button class="newsletter-button" type="submit">S'inscrire</button>
+      </form>
+
+      <section class="footer-legal">
+        <h3 class="footer-subtitle">Mentions légales</h3>
+        <a class="footer-link" href="contact.html">Contact</a>
+        <a class="footer-link" href="a-propos.html">À propos</a>
+        <p class="footer-copy">Copyright 2026 [Sans titre]. Tous droits réservés.</p>
+      </section>
+    </section>
+  </footer>
+</body>
+</html>

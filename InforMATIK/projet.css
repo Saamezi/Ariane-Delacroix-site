@@ -1,0 +1,82 @@
+/* Ce bloc prépare le gabarit partagé des pages de détail avec deux colonnes égales. */
+main article {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg);
+  padding-top: var(--spacing-xl);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-lg);
+}
+
+/* Ce bloc donne la même largeur à l'image et au texte. */
+main article figure,
+main article section {
+  width: 50%;
+  margin: 0;
+}
+
+/* Ce bloc encadre l'image et sa légende dans le style du site. */
+main article img {
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+}
+
+main article figcaption {
+  margin-top: var(--spacing-sm);
+  color: var(--text-secondary);
+}
+
+/* Ce bloc hiérarchise les informations textuelles de la page de détail. */
+main article section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+main article h1 {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 45px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+main article h2 {
+  margin: 0;
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 31.5px;
+}
+
+main article h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 22.5px;
+}
+
+main article p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Ce bloc passe le gabarit de détail sur une colonne en mobile. */
+@media (max-width: 768px) {
+  main article {
+    flex-direction: column;
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  main article figure,
+  main article section {
+    width: 100%;
+  }
+
+  main article h1 {
+    font-size: 31.5px;
+  }
+}

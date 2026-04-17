@@ -1,0 +1,108 @@
+/* Ce bloc règle les espacements généraux des pages. */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-lg);
+}
+
+/* Ce bloc met en place les zones d'introduction et les titres principaux. */
+.page-hero,
+.intro-section,
+.cta-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.hero-content,
+.intro-block,
+.cta-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  background-color: var(--bg-card);
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+}
+
+/* Ce bloc hiérarchise les petits repères textuels et les titres. */
+.hero-kicker {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.hero-title,
+.intro-title,
+.cta-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 45px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.hero-text,
+.intro-text,
+.cta-text {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Ce bloc transforme le lien principal en bouton bien visible. */
+.hero-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-lg);
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  border-width: 3px;
+  border-style: solid;
+  border-color: var(--text-primary);
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+.hero-button:hover {
+  background-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* Ce bloc adapte les introductions aux petits écrans. */
+@media (max-width: 768px) {
+  main {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .hero-content,
+  .intro-block,
+  .cta-box {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .hero-title,
+  .intro-title,
+  .cta-title {
+    font-size: 31.5px;
+  }
+}
